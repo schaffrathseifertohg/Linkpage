@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Allianz Agentur - Digitaler Counter</title>
+    <title>Allianz Schaffrath & Seifert OHG - Links</title>
     <style>
         :root {
             --allianz-blue: #003781;
@@ -16,26 +16,31 @@
         body { background: var(--bg-gradient); color: var(--text-main); display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 15px; }
         .container { width: 100%; max-width: 450px; background: var(--card-bg); padding: 35px 20px; border-radius: 24px; box-shadow: 0 15px 35px rgba(0, 55, 129, 0.08); text-align: center; }
         
-        /* Allianz Adler Logo-Ersatz */
+        /* Allianz Logo-Ersatz */
         .logo-box { width: 80px; height: 80px; background-color: var(--allianz-blue); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px auto; box-shadow: 0 6px 16px rgba(0, 55, 129, 0.2); }
         .logo-box svg { width: 40px; height: 40px; fill: white; }
         
-        h1 { font-size: 22px; color: var(--allianz-blue); font-weight: 700; margin-bottom: 6px; letter-spacing: -0.5px; }
-        .tagline { font-size: 14px; color: #5a6d82; margin-bottom: 30px; line-height: 1.4; padding: 0 10px; }
+        h1 { font-size: 20px; color: var(--allianz-blue); font-weight: 700; margin-bottom: 6px; letter-spacing: -0.5px; }
+        .tagline { font-size: 13px; color: #5a6d82; margin-bottom: 30px; line-height: 1.4; padding: 0 10px; }
         
         /* Button-Struktur */
         .links-wrapper { display: flex; flex-direction: column; gap: 14px; }
-        .link-item { display: flex; align-items: center; padding: 15px 20px; background: #ffffff; color: var(--allianz-blue); text-decoration: none; border: 2px solid #e1e8f0; border-radius: 14px; font-size: 16px; font-weight: 600; transition: all 0.2s ease-in-out; text-align: left; }
+        .link-item { display: flex; align-items: center; padding: 15px 20px; background: #ffffff; color: var(--allianz-blue); text-decoration: none; border: 2px solid #e1e8f0; border-radius: 14px; font-size: 15px; font-weight: 600; transition: all 0.2s ease-in-out; text-align: left; }
         .link-item:hover { border-color: var(--allianz-blue); background-color: rgba(0, 55, 129, 0.02); transform: translateY(-1px); }
         
-        /* Highlight-Button für wichtige Aktion */
+        /* Highlight-Button für offizielle Homepage */
         .link-item.highlight { background-color: var(--allianz-blue); color: #ffffff; border-color: var(--allianz-blue); }
         .link-item.highlight:hover { background-color: var(--allianz-light); border-color: var(--allianz-light); box-shadow: 0 6px 20px rgba(0, 55, 129, 0.15); }
         
-        /* Icons im Button */
+        /* Social Media spezifische Hover-Farben */
+        .link-item.whatsapp:hover { border-color: #25D366; background-color: rgba(37, 211, 102, 0.03); }
+        .link-item.instagram:hover { border-color: #E1306C; background-color: rgba(225, 48, 108, 0.03); }
+        .link-item.facebook:hover { border-color: #1877F2; background-color: rgba(24, 119, 242, 0.03); }
+        .link-item.tiktok:hover { border-color: #010101; background-color: rgba(1, 1, 1, 0.03); }
+        
         .icon { font-size: 20px; margin-right: 15px; min-width: 24px; text-align: center; }
         
-        /* Pflicht-Impressum laut Vermittlerverordnung */
+        /* Rechtlicher Footer */
         .legal-footer { font-size: 11px; color: #8fa0b5; margin-top: 35px; border-top: 1px solid #ebf0f6; padding-top: 20px; line-height: 1.5; }
         .legal-footer a { color: #5a6d82; text-decoration: none; font-weight: 500; margin: 0 6px; }
         .legal-footer a:hover { text-decoration: underline; color: var(--allianz-blue); }
@@ -44,55 +49,60 @@
 <body>
 
     <div class="container">
-        <!-- Minimalistisches Allianz-Stil-Logo -->
+        <!-- Minimalistisches Logo -->
         <div class="logo-box">
             <svg viewBox="0 0 24 24"><path d="M12 2L2 22h4l3-6h6l3 6h4L12 2zm-1.5 11l1.5-3 1.5 3h-3z"/></svg>
         </div>
         
-        <!-- Titel & Slogan -->
-        <h1>Allianz Agentur [Ihr Name]</h1>
-        <p class="tagline">Ihre Experten für Versicherung, Vorsorge und Vermögen in [Ihre Stadt].</p>
+        <!-- Titel & Agentur-Info -->
+        <h1>Allianz Schaffrath & Seifert OHG</h1>
+        <p class="tagline">Ihre Ansprechpartner für Versicherung & Vorsorge<br>📌 Friedensstraße 52, 39326 Wolmirstedt</p>
 
-        <!-- Haupt-Links (Passen Sie die href-Attribute an) -->
+        <!-- Links -->
         <div class="links-wrapper">
             
             <!-- Offizielle Homepage -->
-            <a href="https://allianz.de[ihr-name]" class="link-item highlight" target="_blank">
-                <span class="icon">🌐</span> Website & Online-Rechner
+            <a href="https://vertretung.allianz.de/schaffrath.seifert.ohg/" class="link-item highlight" target="_blank">
+                <span class="icon">🌐</span> Offizielle Website & Rechner
             </a>
             
-            <!-- Terminbuchung -->
-            <a href="https://allianz.de[ihr-name]/kontakt" class="link-item" target="_blank">
+            <!-- Terminbuchung (Leitet direkt auf das Kontaktformular Ihrer Allianzseite) -->
+            <a href="https://allianz.de" class="link-item" target="_blank">
                 <span class="icon">📅</span> Beratungstermin buchen
             </a>
             
-            <!-- Direktanruf (Ersetzen Sie die Nummer nach tel:) -->
-            <a href="tel:+49123456789" class="link-item">
-                <span class="icon">📞</span> Jetzt direkt anrufen
+            <!-- WhatsApp Chat -->
+            <a href="https://wa.me" class="link-item whatsapp" target="_blank">
+                <span class="icon">💬</span> WhatsApp Beratung
             </a>
             
-            <!-- WhatsApp Chat (Ersetzen Sie die Nummer nach wa.me/) -->
-            <a href="https://wa.me" class="link-item" target="_blank">
-                <span class="icon">💬</span> Chat via WhatsApp
+            <!-- Google Bewertung -->
+            <a href="https://www.google.com/search?sca_esv=96bbe75b45003a9a&sxsrf=APpeQnvO_FVKOQkvCOs3zG9tuYY8zsi6LQ:1787220858814&q=Allianz+Versicherung+Schaffrath+und+Seifert+OHG+Hauptvertretung+in+Wolmirstedt&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-__Ep4VP9_dJ9Pw5z_Zp-VqNsZwjdpzHsJCVq7qIniTUYcJ4TkPuLQReFwgN6irR0ctvpyFo%3D&uds=AJ5uw19iAh-jMlnRMAeEzK0qokC0wrrVh3TuU6crY9Z73_2rmP5TgNB_rIuzwyeUtgdyyesQhpouW0KBj84eH9Vm67KmhKh27zq1lYUw6uatMALC8KksSNXg_cjdIzl-oHeJGYQIcnmCvXG8GmTJVUNsIW8FONBmQxaFB8cJYbVMhjBl8wbwUcqg55c7lFxtTjoiCl2z_gEm&sa=X&ved=2ahUKEwj0ybLD_K6WAxWLV0EAHWUhNuAQ3PALegQIHBAE&biw=2552&bih=1308&dpr=1" class="link-item" target="_blank">
+                <span class="icon">⭐</span> Google Bewertung abgeben
             </a>
-            
-            <!-- Schaden melden / Service -->
-            <a href="https://allianz.de" class="link-item" target="_blank">
-                <span class="icon">🚨</span> Schaden schnell melden
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/schaffrath_seifert_ohg/" class="link-item instagram" target="_blank">
+                <span class="icon">📸</span> Instagram Profil
             </a>
-            
-            <!-- E-Mail -->
-            <a href="mailto:ihre.agentur@allianz.de" class="link-item">
-                <span class="icon">✉️</span> E-Mail senden
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/schaffrath.seifert.ohg" class="link-item facebook" target="_blank">
+                <span class="icon">👥</span> Facebook Seite
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@allianz.wolmirstedt" class="link-item tiktok" target="_blank">
+                <span class="icon">🎵</span> TikTok Videos
             </a>
             
         </div>
 
-        <!-- Rechtlicher Footer (wichtig für deutsche Agenturen) -->
+        <!-- Rechtlicher Footer laut Vermittlerverordnung -->
         <div class="legal-footer">
-            <p>© 2026 Allianz Agentur [Ihr Name]</p>
+            <p>© 2026 Allianz Schaffrath & Seifert OHG</p>
             <p style="margin-top: 5px;">
-                <a href="https://allianz.de[ihr-name]/impressum" target="_blank">Impressum</a> • 
+                <a href="https://allianz.de" target="_blank">Impressum</a> • 
                 <a href="https://allianz.de" target="_blank">Datenschutz</a>
             </p>
         </div>
