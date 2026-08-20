@@ -1,1 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allianz Agentur - Digitaler Counter</title>
+    <style>
+        :root {
+            --allianz-blue: #003781;
+            --allianz-light: #0076c0;
+            --bg-gradient: linear-gradient(135deg, #f4f7fa 0%, #e9eff5 100%);
+            --text-main: #1c2a38;
+            --card-bg: #ffffff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', -apple-system, Arial, sans-serif; }
+        body { background: var(--bg-gradient); color: var(--text-main); display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 15px; }
+        .container { width: 100%; max-width: 450px; background: var(--card-bg); padding: 35px 20px; border-radius: 24px; box-shadow: 0 15px 35px rgba(0, 55, 129, 0.08); text-align: center; }
+        
+        /* Allianz Adler Logo-Ersatz */
+        .logo-box { width: 80px; height: 80px; background-color: var(--allianz-blue); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px auto; box-shadow: 0 6px 16px rgba(0, 55, 129, 0.2); }
+        .logo-box svg { width: 40px; height: 40px; fill: white; }
+        
+        h1 { font-size: 22px; color: var(--allianz-blue); font-weight: 700; margin-bottom: 6px; letter-spacing: -0.5px; }
+        .tagline { font-size: 14px; color: #5a6d82; margin-bottom: 30px; line-height: 1.4; padding: 0 10px; }
+        
+        /* Button-Struktur */
+        .links-wrapper { display: flex; flex-direction: column; gap: 14px; }
+        .link-item { display: flex; align-items: center; padding: 15px 20px; background: #ffffff; color: var(--allianz-blue); text-decoration: none; border: 2px solid #e1e8f0; border-radius: 14px; font-size: 16px; font-weight: 600; transition: all 0.2s ease-in-out; text-align: left; }
+        .link-item:hover { border-color: var(--allianz-blue); background-color: rgba(0, 55, 129, 0.02); transform: translateY(-1px); }
+        
+        /* Highlight-Button für wichtige Aktion */
+        .link-item.highlight { background-color: var(--allianz-blue); color: #ffffff; border-color: var(--allianz-blue); }
+        .link-item.highlight:hover { background-color: var(--allianz-light); border-color: var(--allianz-light); box-shadow: 0 6px 20px rgba(0, 55, 129, 0.15); }
+        
+        /* Icons im Button */
+        .icon { font-size: 20px; margin-right: 15px; min-width: 24px; text-align: center; }
+        
+        /* Pflicht-Impressum laut Vermittlerverordnung */
+        .legal-footer { font-size: 11px; color: #8fa0b5; margin-top: 35px; border-top: 1px solid #ebf0f6; padding-top: 20px; line-height: 1.5; }
+        .legal-footer a { color: #5a6d82; text-decoration: none; font-weight: 500; margin: 0 6px; }
+        .legal-footer a:hover { text-decoration: underline; color: var(--allianz-blue); }
+    </style>
+</head>
+<body>
 
+    <div class="container">
+        <!-- Minimalistisches Allianz-Stil-Logo -->
+        <div class="logo-box">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 22h4l3-6h6l3 6h4L12 2zm-1.5 11l1.5-3 1.5 3h-3z"/></svg>
+        </div>
+        
+        <!-- Titel & Slogan -->
+        <h1>Allianz Agentur [Ihr Name]</h1>
+        <p class="tagline">Ihre Experten für Versicherung, Vorsorge und Vermögen in [Ihre Stadt].</p>
+
+        <!-- Haupt-Links (Passen Sie die href-Attribute an) -->
+        <div class="links-wrapper">
+            
+            <!-- Offizielle Homepage -->
+            <a href="https://allianz.de[ihr-name]" class="link-item highlight" target="_blank">
+                <span class="icon">🌐</span> Website & Online-Rechner
+            </a>
+            
+            <!-- Terminbuchung -->
+            <a href="https://allianz.de[ihr-name]/kontakt" class="link-item" target="_blank">
+                <span class="icon">📅</span> Beratungstermin buchen
+            </a>
+            
+            <!-- Direktanruf (Ersetzen Sie die Nummer nach tel:) -->
+            <a href="tel:+49123456789" class="link-item">
+                <span class="icon">📞</span> Jetzt direkt anrufen
+            </a>
+            
+            <!-- WhatsApp Chat (Ersetzen Sie die Nummer nach wa.me/) -->
+            <a href="https://wa.me" class="link-item" target="_blank">
+                <span class="icon">💬</span> Chat via WhatsApp
+            </a>
+            
+            <!-- Schaden melden / Service -->
+            <a href="https://allianz.de" class="link-item" target="_blank">
+                <span class="icon">🚨</span> Schaden schnell melden
+            </a>
+            
+            <!-- E-Mail -->
+            <a href="mailto:ihre.agentur@allianz.de" class="link-item">
+                <span class="icon">✉️</span> E-Mail senden
+            </a>
+            
+        </div>
+
+        <!-- Rechtlicher Footer (wichtig für deutsche Agenturen) -->
+        <div class="legal-footer">
+            <p>© 2026 Allianz Agentur [Ihr Name]</p>
+            <p style="margin-top: 5px;">
+                <a href="https://allianz.de[ihr-name]/impressum" target="_blank">Impressum</a> • 
+                <a href="https://allianz.de" target="_blank">Datenschutz</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
